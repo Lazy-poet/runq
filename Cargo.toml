@@ -1,0 +1,14 @@
+[package]
+name = "runq"
+version = "0.1.0"
+edition = "2024"
+authors = ["Emmanuel E. emmanuelhemarxyll@gmail.com"]
+description = "Macro-based job orchestrator with distributed locking and automatic retries"
+keywords = ["cron", "jobs", "scheduler", "background", "distributed"]
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/Lazy-poet/runq"
+homepage = "https://github.com/Lazy-poet/runq"
+categories=["asynchronous", "concurrency", "development-tools"]
+
+[dependencies]
